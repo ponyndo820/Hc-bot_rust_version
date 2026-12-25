@@ -1,0 +1,5 @@
+/target
+whatsapp.db*
+sessions/
+.env
+*.log
